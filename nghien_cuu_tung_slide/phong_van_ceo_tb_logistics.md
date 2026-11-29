@@ -49,7 +49,7 @@ Thời lượng: 30 phút. Một người hỏi, một người ghi.
 
 ### 5. Giới thiệu Movago và xin bước tiếp (5 phút)
 
-Mở demo [movago-odylytics.vercel.app](https://movago-odylytics.vercel.app), chạy ca INV-095: hóa đơn tính phí chứng từ 1.300.000 ₫, bảng giá duyệt là 500.000 ₫, Movago giữ dòng đó lại kèm căn cứ hai phía. Nói rõ đây là dữ liệu giả lập và phần AI đọc PDF đang mô phỏng.
+Mở demo [movago.odylytics.com](https://movago.odylytics.com), chạy ca INV-095: hóa đơn tính phí chứng từ 1.300.000 ₫, bảng giá duyệt là 500.000 ₫, Movago giữ dòng đó lại kèm căn cứ hai phía. Nói rõ đây là dữ liệu giả lập và phần AI đọc PDF đang mô phỏng.
 
 17. Cảnh này có giống chuyện xảy ra ở công ty chị không? Chỗ nào khác với thực tế?
 18. Nếu công cụ này chạy tốt, chị muốn thấy kết quả gì sau một tháng thì mới tiếp tục dùng (số phút tiết kiệm, số tiền chặn được, số hóa đơn dồn ít đi)?

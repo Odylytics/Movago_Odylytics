@@ -109,7 +109,7 @@ AI không quyết định số tiền: mọi chênh lệch đều có phép tín
 
 ## 08 · Mockup / Demo · Ca INV-095: phí chứng từ chênh +$31 (800.000 đ)
 
-Bốn ảnh chụp từ [web demo](https://movago-odylytics.vercel.app): trang giới thiệu, kết quả từng dòng, căn cứ hai phía, nhận ra bản gửi lại.
+Bốn ảnh chụp từ [web demo](https://movago.odylytics.com): trang giới thiệu, kết quả từng dòng, căn cứ hai phía, nhận ra bản gửi lại.
 
 | Dòng phí | Hóa đơn | Bảng giá đã duyệt | Kết quả |
 |---|---:|---:|---|
@@ -144,4 +144,4 @@ Bằng chứng: hóa đơn trang 1 ↔ RATE-V3 dòng 12. *Dữ liệu giả lậ
 
 ## Slide kết
 
-**Kiểm tra trước khi chi.** *Move smarter. Go safer.* Đề nghị pilot 30–100 bộ hồ sơ với một forwarder tại TP.HCM. movago-odylytics.vercel.app · odylytics@gmail.com
+**Kiểm tra trước khi chi.** *Move smarter. Go safer.* Đề nghị pilot 30–100 bộ hồ sơ với một forwarder tại TP.HCM. movago.odylytics.com · odylytics@gmail.com

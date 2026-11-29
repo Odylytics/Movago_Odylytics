@@ -6,7 +6,7 @@ Notes for whoever lays it out:
 
 - Keep the "Simulated data" and "Illustrative" labels next to the numbers they belong to, or judges will read those numbers as results.
 - The survey has no results yet, so leave user-validation numbers out until it does.
-- Use screenshots from the live demo (movago-odylytics.vercel.app) for images. Stock photos of trucks or ports don't fit.
+- Use screenshots from the live demo (movago.odylytics.com) for images. Stock photos of trucks or ports don't fit.
 
 Fold order: closed, the reader sees panel 1 (front). Opening the cover shows panel 3 (the flap) next to panel 6. Opening the flap shows the inside spread, panels 4, 5 and 6. Panel 2 is the back.
 
@@ -28,7 +28,7 @@ Team Odylytics · KTC Ideathon 2026 · Operations & Productivity
 
 **Try it now**
 
-**movago-odylytics.vercel.app**
+**movago.odylytics.com**
 
 *[QR code to the demo]*
 
@@ -156,5 +156,5 @@ Freight invoices arrive as PDFs and scans, the shipment details sit with operati
 - Catches resent invoices
 - Works from CSV, with no change to your systems
 
-Try the demo: **movago-odylytics.vercel.app**
+Try the demo: **movago.odylytics.com**
 Pilot with us: **odylytics@gmail.com**

@@ -1,6 +1,6 @@
 # Set B · Web App Evaluation (English)
 
-English version of [Bộ B](bo_b_danh_gia_web_app.md). Administered **after** the participant uses the web demo ([`#/demo`](https://movago-odylytics.vercel.app/#/demo)). [Set A](set_a_market_problem_survey_en.md) is administered before the demo. Both sets use the same participant code (`P01`, `P02`…) so data can be linked without collecting identity.
+English version of [Bộ B](bo_b_danh_gia_web_app.md). Administered **after** the participant uses the web demo ([`#/demo`](https://movago.odylytics.com/#/demo)). [Set A](set_a_market_problem_survey_en.md) is administered before the demo. Both sets use the same participant code (`P01`, `P02`…) so data can be linked without collecting identity.
 
 Aim: to show that people in the industry can **use** the tool, **understand** its results, **trust** the evidence and **intend to use it for real**. Every measure here is taken on **simulated data**. Do not report it as effectiveness in real work; that needs a pilot (see [project brief](../colio_ai_project_brief.md), section 3).
 

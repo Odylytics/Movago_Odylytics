@@ -7,9 +7,9 @@ AI freight-invoice checking for logistics accounts payable.
 
 ![Status](https://img.shields.io/badge/status-prototype%20%C2%B7%20simulated%20data-orange.svg)
 ![React](https://img.shields.io/badge/web-React%20%2B%20Vite-61DAFB.svg)
-![Licence](https://img.shields.io/badge/licence-all%20rights%20reserved-lightgrey.svg)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](LICENSE)
 
-[Live demo](https://movago-odylytics.vercel.app) · [Demo README](web/README.md) · [Project brief](colio_ai_project_brief.md) · [Team](ODYLYTICS_TEAM.md)
+[Live demo](https://movago.odylytics.com) · [Demo README](web/README.md) · [Project brief](colio_ai_project_brief.md) · [Team](ODYLYTICS_TEAM.md)
 
 </div>
 
@@ -48,7 +48,7 @@ Interviews and a pilot with real invoices are still ahead. Figures in the demo a
 
 ## Licence
 
-Copyright © 2026 Odylytics. All rights reserved: no open-source licence is granted yet. Photos are credited in [`web/public/img/CREDITS.md`](web/public/img/CREDITS.md); avatars are Notionists by Zoish (CC0).
+[MIT](LICENSE), © 2026 Odylytics. Photos are credited in [`web/public/img/CREDITS.md`](web/public/img/CREDITS.md); avatars are Notionists by Zoish (CC0).
 
 <div align="center">
 

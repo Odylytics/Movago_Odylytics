@@ -2,7 +2,7 @@
 
 > Move smarter. Go safer. · Team Odylytics
 
-**Live demo:** https://movago-odylytics.vercel.app
+**Live demo:** https://movago.odylytics.com
 
 A runnable MVP of Movago: it checks each line of a freight invoice against the shipment file and the approved rate card, shows the evidence behind every discrepancy, records who verifies it, flags resubmitted PDFs and exports a CSV report. All data is simulated.
 
@@ -27,7 +27,7 @@ npm run build      # static site in dist/
 
 Design: layout from [DESIGN.md](../DESIGN.md) (Movora template), colours, fonts and themes from [DEMO_DESIGN_RULES.md](../DEMO_DESIGN_RULES.md). Dark theme by default; the nav toggle switches to light and stores the choice in `localStorage` (`movago.theme`). Wheel and trackpad scrolling get momentum from [Lenis](https://github.com/darkroomengineering/lenis) (`src/smooth.ts`), off when the visitor prefers reduced motion; touch scrolling stays native. Photos are from Unsplash, credited in [public/img/CREDITS.md](public/img/CREDITS.md); line art in `src/art.tsx` is drawn for Movago.
 
-Hash routing, so `dist/` works on any static host. Production is the Vercel project `movago-odylytics`; redeploy from this folder with `npx vercel@latest deploy --prod`.
+Hash routing, so `dist/` works on any static host. Production is served at movago.odylytics.com (Vercel project `movago-odylytics`); redeploy from this folder with `npx vercel@latest deploy --prod`.
 
 ## What is real and what is simulated
 

@@ -1,6 +1,6 @@
 # Bộ B · Đánh giá web app Movago sau khi dùng thử
 
-Đo **sau khi người tham gia tự dùng web demo** ([`#/demo`](https://movago-odylytics.vercel.app/#/demo)). Bộ A ([khảo sát vấn đề và thị trường](bo_a_khao_sat_van_de_thi_truong.md)) đo trước khi xem demo. Hai bộ dùng chung một mã người tham gia (`P01`, `P02`…) để ghép dữ liệu mà không thu danh tính.
+Đo **sau khi người tham gia tự dùng web demo** ([`#/demo`](https://movago.odylytics.com/#/demo)). Bộ A ([khảo sát vấn đề và thị trường](bo_a_khao_sat_van_de_thi_truong.md)) đo trước khi xem demo. Hai bộ dùng chung một mã người tham gia (`P01`, `P02`…) để ghép dữ liệu mà không thu danh tính.
 
 Mục tiêu: chứng minh người trong ngành **dùng được**, **hiểu được kết quả**, **tin được căn cứ** và **có ý định dùng thật**. Mọi số đo ở đây là số đo trên **dữ liệu giả lập**. Không báo cáo như hiệu quả trong công việc thật. Hiệu quả thật cần pilot theo [brief](../colio_ai_project_brief.md) mục 3.
 

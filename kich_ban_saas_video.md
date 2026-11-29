@@ -211,7 +211,7 @@ Chèn giữa shot 9 và shot 10. Kịch bản chi tiết, nguồn và checklist 
 ```
 Movago
 Move smarter. Go safer.
-[ Try the prototype ]  movago-odylytics.vercel.app
+[ Try the prototype ]  movago.odylytics.com
 Odylytics · KTC Ideathon 2026
 ```
 
