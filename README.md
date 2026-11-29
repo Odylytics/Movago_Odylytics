@@ -1,29 +1,57 @@
+<div align="center">
+
 # Movago
 
-> Move smarter. Go safer.
+**Move smarter. Go safer.**
+AI freight-invoice checking for logistics accounts payable.
 
-Đề xuất của đội Odylytics cho KTC Ideathon. Movago giúp kế toán công nợ của công ty giao nhận hàng biển kiểm tra từng khoản cước trước khi thanh toán. Hệ thống đối chiếu chứng từ đề nghị chi với hồ sơ lô hàng và giá đã duyệt, rồi đưa ra kết quả kèm căn cứ để người phụ trách xác minh.
+![Status](https://img.shields.io/badge/status-prototype%20%C2%B7%20simulated%20data-orange.svg)
+![React](https://img.shields.io/badge/web-React%20%2B%20Vite-61DAFB.svg)
+![Licence](https://img.shields.io/badge/licence-all%20rights%20reserved-lightgrey.svg)
 
-## Đọc theo mục đích
+[Live demo](https://movago-odylytics.vercel.app) · [Demo README](web/README.md) · [Project brief](colio_ai_project_brief.md) · [Team](ODYLYTICS_TEAM.md)
 
-| Cần làm gì | Đọc ở đâu |
+</div>
+
+Movago helps the accounts-payable team of a sea-freight forwarder check every charge before it is paid. It matches the **payment-request invoice**, the **shipment file** and the **approved rate card**, recalculates the lines it has evidence for, and shows each discrepancy with its sources so a person can verify it. It never approves a payment: that stays in the company's own process.
+
+Each line ends in one of three results: **Matches within the checked scope**, **Discrepancy**, or **Missing basis**.
+
+## Web demo
+
+A runnable MVP in [`web/`](web/) (React, TypeScript, Vite, no backend). Try the main case `INV-095`: a document fee of 1,300,000 VND against an approved 500,000 VND, a **+800,000 VND** difference before tax, with both sources one click away.
+
+```bash
+cd web && npm install && npm run dev    # http://localhost:5173
+npm test                                # 14 tests
+```
+
+Pages: landing, business case with cited figures, interactive demo, rate-card builder, and a guided story (about 98 s). All data is **simulated**; the demo says which parts are live (matching, recalculation, resubmission check, CSV export) and which are scripted (AI reading). Details: [`web/README.md`](web/README.md).
+
+## Repository map
+
+| Need | Read |
 |---|---|
-| Nắm ý tưởng Movago nhanh (cho ai, quy trình, chen vào đâu, còn thiếu gì) | [Tóm tắt ý tưởng (Word)](tong_quan/Movago_Tom_tat_y_tuong.docx) |
-| Chốt khách hàng, phạm vi MVP, kế hoạch pilot và mô hình kinh doanh | [Brief dự án](colio_ai_project_brief.md) |
-| Chọn bài toán kinh doanh và chuẩn bị bằng chứng cho pitch | [Nghiên cứu bài toán kinh doanh](nghien_cuu_tung_slide/colio_ai_business_problems.md) |
-| Làm deck | [Deck tiếng Anh để nộp](nghien_cuu_tung_slide/Movago_Pitch_V4.pptx) · [Nội dung từng slide](colio_ai_noi_dung_slide.md) |
-| Chạy demo 3 phút và chuẩn bị hỏi đáp | [Kịch bản demo và hỏi đáp](colio_ai_pitch_research_vi.md) |
-| Tra tên, slogan và quy tắc thiết kế website demo | [Quy tắc thiết kế demo](DEMO_DESIGN_RULES.md) |
-| Chạy web demo (MVP), bộ ca và demo tham chiếu | [Movago web demo](web/README.md) · [Kế hoạch dựng web](WEB_DEMO_BUILD_PLAN.md) |
-| So sánh đối thủ, quy mô thị trường và lý do “why now” | [Phân tích cạnh tranh](nghien_cuu_tung_slide/phan_tich_canh_tranh.md) |
-| Khảo sát kế toán công nợ (Google Forms) | [Form khảo sát](nghien_cuu_tung_slide/form_khao_sat.md) |
-| Trả lời câu hỏi của giám khảo | [Phụ lục Q&A](nghien_cuu_tung_slide/Movago_Appendix_QA_EN.pptx) |
-| Đo bằng chứng học thuật cho khách hàng và nhà đầu tư | [Bộ A: khảo sát vấn đề và thị trường](so_lieu_minh_chung/bo_a_khao_sat_van_de_thi_truong.md) · [Bộ B: đánh giá web app](so_lieu_minh_chung/bo_b_danh_gia_web_app.md) · Bản tiếng Anh: [Set A](so_lieu_minh_chung/set_a_market_problem_survey_en.md), [Set B](so_lieu_minh_chung/set_b_web_app_evaluation_en.md) |
-| Điền khảo sát (Google Forms) | [Form Set A: khảo sát vấn đề và thị trường](https://docs.google.com/forms/d/e/1FAIpQLSe-zXE-IjDZZWriBrEOGiede7HuIvhAvWvWgyrT73HkQy-zIA/viewform?usp=dialog) · [Form Set B: đánh giá web app](https://docs.google.com/forms/d/e/1FAIpQLSeapRCHg3e7KRJooFIoXcfqUdiayNJzMf0m9D6zduzkrcGrKA/viewform?usp=dialog) |
-| Phỏng vấn kế toán công nợ để lấy số liệu thật | [Kịch bản phỏng vấn](nghien_cuu_tung_slide/phong_van_ke_toan_cong_no.md) |
-| Đo AI đọc hóa đơn thật | [Bộ kiểm thử trích xuất](nghien_cuu_tung_slide/kiem_thu_trich_xuat/README.md) |
-| Tra thông tin đội và hồ sơ công khai | [Đội Odylytics](ODYLYTICS_TEAM.md) |
-| Xây luồng kiểm tra và kiểm thử ngoại lệ | [Cách Movago hoạt động](nghien_cuu_tung_slide/colio_ai_hoat_dong_the_nao.md) |
-| Tìm mẫu tài liệu và chuẩn bị bộ test | [Nguồn dữ liệu và chứng từ](nghien_cuu_tung_slide/nguon_du_lieu_chung_tu_colio.md) |
+| The idea in one page | [`tong_quan/`](tong_quan/Movago_Tom_tat_y_tuong.docx) |
+| Customer, MVP scope, pilot plan, business model | [`colio_ai_project_brief.md`](colio_ai_project_brief.md) |
+| Problem research, competition, market | [`nghien_cuu_tung_slide/`](nghien_cuu_tung_slide/) |
+| Pitch deck, 10-minute script, judge Q&A | [`AI4Biz_Odylytics_2026_Slide.pdf`](AI4Biz_Odylytics_2026_Slide.pdf) · [`kich_ban_thuyet_trinh_10_phut_EN.md`](kich_ban_thuyet_trinh_10_phut_EN.md) |
+| Surveys, interviews, web-app evaluation | [`so_lieu_minh_chung/`](so_lieu_minh_chung/) |
+| Competition submissions | [`rmit_hack_a_venture_2026/`](rmit_hack_a_venture_2026/README.md) |
+| Name, slogan, design rules | [`DEMO_DESIGN_RULES.md`](DEMO_DESIGN_RULES.md) · [`DESIGN.md`](DESIGN.md) |
 
-Bài toán ưu tiên kiểm chứng là giảm công tìm và đối chiếu căn cứ giá, đồng thời phát hiện chênh lệch có thể xác minh trước khi chi. Ca `INV-095` là dữ liệu giả lập. Hiệu quả, tỷ lệ sai lệch và mức sẵn sàng trả phí cần đo trong pilot.
+Most documents are written in Vietnamese; the pitch script and the demo are in English.
+
+## Status and honesty
+
+Interviews and a pilot with real invoices are still ahead. Figures in the demo are simulated or come from cited public sources; effect, error rate and willingness to pay are to be measured in the pilot.
+
+## Licence
+
+Copyright © 2026 Odylytics. All rights reserved: no open-source licence is granted yet. Photos are credited in [`web/public/img/CREDITS.md`](web/public/img/CREDITS.md); avatars are Notionists by Zoish (CC0).
+
+<div align="center">
+
+Powered by **Odylytics**
+
+</div>
